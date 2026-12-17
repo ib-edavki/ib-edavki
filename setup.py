@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf8") as fh:
 
 setup(
     name="ib_edavki",
-    version="1.4.8",
+    version="1.4.9",
     py_modules=["ib_edavki", "generators.doh_obr"],
     python_requires=">=3.9",
     install_requires=["requests", "certifi>=2024.8.30"],

@@ -125,6 +125,16 @@ def getCurrencyRate(dateStr, currency, rates):
 
 
 def main():
+    print(
+        "OPOZORILO: ib-edavki še vedno delujejo, vendar niso več aktivno vzdrževan projekt. "
+        "Za večino običajnih uporabnikov še vedno opravijo 99 % naloge. "
+        "Zavedajte se le, da ne podpirajo nekaterih korporativnih dogodkov, kot so prevzemi in združitve, "
+        "napačno prijavijo ETC-je v Doh-KDVP (namesto v D-IFI) in vsebujejo še nekaj napak. "
+        "Moje priporočilo je, da preverite tudi druga orodja, ki so za pretvorbo na voljo na spletu, "
+        "npr. Portfelj https://portfelj.net (če vam je pomembna zasebnost) "
+        "ali Davkomat https://davkomat.si (če vam je pomembna enostavna uporaba).\n"
+    )
+
     if not os.path.isfile("taxpayer.xml"):
         print("Modify taxpayer.xml and add your data first!")
         f = open("taxpayer.xml", "w+", encoding="utf-8")

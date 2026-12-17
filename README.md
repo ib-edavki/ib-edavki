@@ -1,3 +1,13 @@
+Skripta `ib-edavki` je nastala leta 2015, ko je trgovanje iz hobija preraslo v side-gig in ročno vpisovanje trgovanj v eDavke ni prišlo več v poštev. Ko sem jo leta 2016 objavil na GitHubu, je bila vrsto let edina takšna rešitev, ki je dosegla širši krog uporabnikov in bila deležna veliko pomoči skupnosti. Hvala vsem, ki ste prispevali k boljši kodi - @ddbk @mastenm @nikegp @brinkokevin @ZigaSajovic @pronebird @m3012 @greymag @mfilej @andrazpovse @ZiGaMi - in skupnosti, ki je bogatila `companies.xml`.
+
+Po letu 2020 so se začele pojavljati plačljive in brezplačne storitve, ki so enako delo opravile na uporabniku prijaznejši način in podprle še druge borzne posrednike, v zadnjem letu pa komaj sledimo vsem vibe-codanim rešitvam, ki rešujejo isti problem. Verjamem, da so `ib-edavki` vede ali nevede pomagali pri razvoju teh orodij.
+
+V `ib-edavki` se je medtem nabralo kar nekaj predlogov, predvsem pa odkritih napak, ki bi zahtevale popravke kode. V okolju, kjer isti problem zdaj rešuje več ducatov drugih orodij, je vložek žetonov in volje za razvoj postal nesmiseln. Nadaljnjega razvoja skripte v tej obliki ne bo.
+
+`ib-edavki` še vedno delujejo in bodo ostali na voljo. Za večino običajnih uporabnikov še vedno opravijo 99 % naloge. Zavedaj se le, da ne podpirajo nekaterih korporativnih dogodkov, kot so prevzemi in združitve, napačno prijavijo ETC-je v Doh-KDVP (zadnja interpretacija FURS-a je, da ti spadajo v D-IFI) in vsebujejo še nekaj napak. Moje priporočilo je, da preveriš tudi druga orodja, ki so za pretvorbo na voljo na spletu, kot so npr. [Portfelj](https://portfelj.net) (če ti je pomembna zasebnost) ali [Davkomat](https://davkomat.si) (če ti je pomembna enostavna uporaba).
+
+---
+
 # InteractiveBrokers -> FURS eDavki konverter
 _Skripta, ki prevede XML poročilo trgovalnih poslov, dividend in obresti Stock Yield Enhancement programa v platformi InteractiveBrokers v XML format primeren za uvoz v obrazce:_
 * _Doh-KDVP - Napoved za odmero dohodnine od dobička od odsvojitve vrednostnih papirjev in drugih deležev ter investicijskih kuponov,_
